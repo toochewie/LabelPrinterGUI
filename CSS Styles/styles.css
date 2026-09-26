@@ -1,5 +1,5 @@
 button {
-  font-family: inherit
+  	font-family: inherit
 }
 
 
@@ -8,9 +8,9 @@ button {
 }
 
 .flexContainer {
-  display: flex;
-  justify-content: flex-start;
-  flex-flow: row wrap;
+	display: flex;
+	justify-content: flex-start;
+	flex-flow: row wrap;
 }
 
 /* Base class for common styles */
